@@ -1,0 +1,18 @@
+{
+  "source": "https://github.com/vicky0700018/haimora-wellness",
+  "capabilities": [
+    { "capability": "code", "source": "Public GitHub repository; React 19, TanStack Start, Tailwind CSS", "outcome": "Import all site routes and demo admin features into this project", "status": "migrate", "next_action": "Copy app source while preserving the target framework versions" },
+    { "capability": "schema", "source": "None detected", "outcome": "No database schema or migrations to move", "status": "not_present", "next_action": "None" },
+    { "capability": "records", "source": "Seed content in code; admin changes and enquiries use browser localStorage", "outcome": "Include seeded demo content; existing browser-created entries are not in GitHub", "status": "pending", "next_action": "Ask for an export from the original browser app if those entries need to be retained" },
+    { "capability": "auth identities", "source": "Frontend-only demo login with a bundled demo credential; no identity provider or user export", "outcome": "Preserve the demo-only login; no real user accounts to migrate", "status": "not_present", "next_action": "None for this demo; production login would require a separate Cloud setup" },
+    { "capability": "authorization", "source": "Client-side demo session only; no server or database access rules", "outcome": "Preserve current demo-only behavior and label it as such", "status": "preserve", "next_action": "Do not treat the admin screen as production-secure" },
+    { "capability": "uploaded file bytes", "source": "15 Lovable CDN image pointers in the repository", "outcome": "Rehost referenced images for this project", "status": "migrate", "next_action": "Download source images temporarily and create target-project asset pointers" },
+    { "capability": "external providers", "source": "Google Maps iframe and Google Fonts; no server integrations detected", "outcome": "Keep these public embeds and font links", "status": "preserve", "next_action": "Verify the embed and fonts render" },
+    { "capability": "public endpoints", "source": "None detected", "outcome": "No public APIs to migrate", "status": "not_present", "next_action": "None" },
+    { "capability": "callbacks and webhooks", "source": "None detected", "outcome": "No callbacks or webhooks to migrate", "status": "not_present", "next_action": "None" },
+    { "capability": "schedules", "source": "None detected", "outcome": "No scheduled jobs to migrate", "status": "not_present", "next_action": "None" },
+    { "capability": "secrets", "source": "No environment variables or server credentials detected", "outcome": "No secret values required for this demo", "status": "not_present", "next_action": "None" },
+    { "capability": "cutover", "source": "Public GitHub repository; no connected deployment target provided", "outcome": "Import into the current preview only; do not alter the source repository", "status": "not_requested", "next_action": "None" },
+    { "capability": "verification", "source": "Routes, local demo workflows, and external image assets", "outcome": "Pending build and live-preview checks", "status": "pending", "next_action": "Check the preview and key user flows after import" }
+  ]
+}
